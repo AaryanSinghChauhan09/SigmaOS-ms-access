@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ms-access-maintenance
-description: Maintain SigmaOS-ms-access (system): MS Access database schema and query bridge for SigmaOS
+description: "Maintain SigmaOS-ms-access (system): MS Access database schema and query bridge for SigmaOS"
 ---
 
 # SigmaOS-ms-access Maintenance & Parity Skill
