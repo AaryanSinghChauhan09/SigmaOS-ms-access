@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-ms-access"
 version = "0.1.0"
-category = "data-science"
+category = "Data Tools"
 description = "MS Access database schema and query bridge for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
